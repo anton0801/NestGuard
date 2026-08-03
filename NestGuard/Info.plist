@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>We use this permission to measure app performance and deliver a relevant experience.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Allow access to the camera when a website requests an upload.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Allow access to the photo library when a website requests an upload.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+		<string>processing</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>paytmmp</string>
+		<string>paytm</string>
+		<string>phonepe</string>
+		<string>bankid</string>
+		<string>tez</string>
+		<string>gpay</string>
+		<string>bhim</string>
+		<string>upi</string>
+		<string>credpay</string>
+		<string>whatsapp</string>
+		<string>tg</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Inter-VariableFont_opsz,wght.ttf</string>
+	</array>
+</dict>
+</plist>

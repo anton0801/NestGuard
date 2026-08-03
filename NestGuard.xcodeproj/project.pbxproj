@@ -1,0 +1,751 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0011B3FA6D021F81941281CA /* TaskNoteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33C269AFFD739FCD10BBA74 /* TaskNoteViews.swift */; };
+		037E822D2E4C76996773E0B9 /* WebViewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103918FC3D2E2703AC1266D7 /* WebViewScreen.swift */; };
+		1197B07837EAC7B5BC08E74A /* SetupViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E98AE24FCD68F1B8539779F /* SetupViews.swift */; };
+		1E4C2E49370D491E2264DB2B /* RootViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EA6267B86FEA890A3126D89 /* RootViewModel.swift */; };
+		23BDFDA3C2F63446E413087D /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3AEA88A5BB2636415D16E6F /* SampleData.swift */; };
+		2C97A6AD787A9D7235D5AF25 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F38C1383EFBCC658F0D478B0 /* Formatters.swift */; };
+		302924D07F067FF2343CF9A9 /* AppsFlyerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0584F1FAB789397FA2CFC5D8 /* AppsFlyerManager.swift */; };
+		30DB9912EE1A785C69F8C9F8 /* NavButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27D0249331B4CF850000188E /* NavButton.swift */; };
+		3293128A40F8CD7855B7E3AC /* DataRecoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81A9A541BA98B4461653460 /* DataRecoveryView.swift */; };
+		332D7169A3FC4C4ADB830067 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DF31A05CD858EFA27E38B8 /* DataStore.swift */; };
+		3B27A56E6BE17FE1732830BE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57A13D1007FD24BA71912FDD /* Models.swift */; };
+		460C008788015D5847F2A289 /* Pickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 370151156EE8DF60E8B4197B /* Pickers.swift */; };
+		49144716261B2873B8472FDF /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F461C0E7C383D8399DD4A1E /* DashboardView.swift */; };
+		557F59D77786754CBC65F9F0 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5E2C51A088860D78AB9FF2E /* Theme.swift */; };
+		55D415DA30913C5A374FBE13 /* RouteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 250523F8D97464E4582F897B /* RouteViews.swift */; };
+		63FE49C6AAD69651EB453AB7 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F87DDA497725A3F5B9DB45B7 /* LaunchView.swift */; };
+		6C5C1D2C2CF4EACD4447B715 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEEE09FAD4946F8809B3A4CF /* Components.swift */; };
+		7811D8C64EE88C8B39822B69 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBC8BCA7499379A97990386 /* NotificationManager.swift */; };
+		888562102ACCC6B9D26BAB2D /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E22D198791CE4BA031453F1D /* MainTabView.swift */; };
+		89D77232810C27B195064975 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126D6412D96B0B24259B6C7D /* OnboardingView.swift */; };
+		8EEBEBBC9CDD3D15EF37F51C /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E9524B49C6C1B3F4B56A422 /* Secrets.swift */; };
+		8FE78138266E2BD8438CCA2D /* Charts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5904BBC3EB5F385CC9BBF677 /* Charts.swift */; };
+		908902913A5FEB30849C52F8 /* WrapperStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A61F6ACCBCA39521880496A /* WrapperStore.swift */; };
+		91A1673D7D98421D3D0179FA /* PushManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CAA3A9A2F6CBEF59F16073 /* PushManager.swift */; };
+		9C77F703E53D83CCFFAC4F33 /* QuickFeedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D493A00E5AB2C28A70E48B42 /* QuickFeedViews.swift */; };
+		9F27396F1A1CC0CAD7989FDD /* ConfigService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78BAE3F6010C48A3C876F031 /* ConfigService.swift */; };
+		A605E79968C8729D6CDB64A1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C9C5890B00D6D3D599CF13 /* AppDelegate.swift */; };
+		AA0000000000000000000001 /* Inter-VariableFont_opsz,wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000009 /* Inter-VariableFont_opsz,wght.ttf */; };
+		AA0000000000000000000002 /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AA0000000000000000000003 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000021 /* FirebaseMessaging */; };
+		AA0000000000000000000004 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000022 /* AppsFlyerLib */; };
+		AA0000000000000000000005 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000023 /* FirebaseMessaging */; };
+		AA0000000000000000000024 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000007 /* NotificationService.swift */; };
+		AA0000000000000000000027 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000028 /* GoogleService-Info.plist */; };
+		ADC8D6A669BAF264BD944A7D /* CareLogViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 319426D2252C0CB6EE8060E2 /* CareLogViews.swift */; };
+		B402B5445DE57EFC00CCDDD1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E9FABC61000A7FD83B451C6 /* SettingsView.swift */; };
+		BC774734DC11710FB36FB18A /* ReviewViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC0D0ED1C37A085111396317 /* ReviewViews.swift */; };
+		BE09509C726E0E9046AFB490 /* PushRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF5B840204854DC23E1B913 /* PushRouter.swift */; };
+		C1CD51C94E0D991CF6B972A5 /* WrapperRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C48534D6D476E8796DBB45 /* WrapperRootView.swift */; };
+		C22544B2ADB86F7E89165995 /* AnalyticsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C109F3C72ACC05044F2997 /* AnalyticsViews.swift */; };
+		C6A3DD53705BB24D881BFEDF /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8D54F76E0A5F96A581DF0CDC /* Preview Assets.xcassets */; };
+		C88AE5E4A8137E459BD4A24C /* NestGuardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2171C854B3E784D606254EE5 /* NestGuardApp.swift */; };
+		CB3080B59D6585229D177AD5 /* PrePermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4FE1544741BF04238F0841 /* PrePermissionView.swift */; };
+		D104D11189389958E0E9F8CD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B9362427B1F9912B138A4AAC /* Assets.xcassets */; };
+		DCFD0AC695258DBA5B125E23 /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD5A8EA2AAB0A2B80F1CBD09 /* PhotoPicker.swift */; };
+		DEA641E168765EBB05AF638E /* NoInternetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E713F4F0BC60E612146F92EC /* NoInternetView.swift */; };
+		E778BEAA207CC8A8B11361D2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86B08789A64542F3C7F926FA /* RootView.swift */; };
+		EB7D5C33B5DE5F57B03B612B /* InventoryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B0EE22190D2884F84A593AC /* InventoryViews.swift */; };
+		F30DED1EBA42C0BC05F91D8C /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DED7C07DE9E23D400C8814B /* AppSettings.swift */; };
+		FA5729EF2AC3653422203396 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9AFB33FD8B8813ED1C6BD09 /* NetworkMonitor.swift */; };
+		FF98A4123A1747CCAE740F0C /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B6A51E629F9163CC7B04B8 /* ShareSheet.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA0000000000000000000011 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 918C003BCFAD5126596AF1AD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000000000000000000010;
+			remoteInfo = NotificationService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA0000000000000000000012 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA0000000000000000000002 /* NotificationService.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00C9C5890B00D6D3D599CF13 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0584F1FAB789397FA2CFC5D8 /* AppsFlyerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppsFlyerManager.swift; sourceTree = "<group>"; };
+		103918FC3D2E2703AC1266D7 /* WebViewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewScreen.swift; sourceTree = "<group>"; };
+		126D6412D96B0B24259B6C7D /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = Views/Onboarding/OnboardingView.swift; sourceTree = "<group>"; };
+		1A61F6ACCBCA39521880496A /* WrapperStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrapperStore.swift; sourceTree = "<group>"; };
+		2171C854B3E784D606254EE5 /* NestGuardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NestGuardApp.swift; sourceTree = "<group>"; };
+		250523F8D97464E4582F897B /* RouteViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RouteViews.swift; path = Views/Screens/RouteViews.swift; sourceTree = "<group>"; };
+		27D0249331B4CF850000188E /* NavButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NavButton.swift; path = Views/Support/NavButton.swift; sourceTree = "<group>"; };
+		2A4FE1544741BF04238F0841 /* PrePermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrePermissionView.swift; sourceTree = "<group>"; };
+		2DED7C07DE9E23D400C8814B /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppSettings.swift; path = App/AppSettings.swift; sourceTree = "<group>"; };
+		319426D2252C0CB6EE8060E2 /* CareLogViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CareLogViews.swift; path = Views/Screens/CareLogViews.swift; sourceTree = "<group>"; };
+		370151156EE8DF60E8B4197B /* Pickers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Pickers.swift; path = Views/Support/Pickers.swift; sourceTree = "<group>"; };
+		3E98AE24FCD68F1B8539779F /* SetupViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SetupViews.swift; path = Views/Screens/SetupViews.swift; sourceTree = "<group>"; };
+		47B6A51E629F9163CC7B04B8 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ShareSheet.swift; path = Views/Support/ShareSheet.swift; sourceTree = "<group>"; };
+		57A13D1007FD24BA71912FDD /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models/Models.swift; sourceTree = "<group>"; };
+		5904BBC3EB5F385CC9BBF677 /* Charts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Charts.swift; path = Views/Support/Charts.swift; sourceTree = "<group>"; };
+		5EBC8BCA7499379A97990386 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NotificationManager.swift; path = Persistence/NotificationManager.swift; sourceTree = "<group>"; };
+		6B0EE22190D2884F84A593AC /* InventoryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InventoryViews.swift; path = Views/Screens/InventoryViews.swift; sourceTree = "<group>"; };
+		71C109F3C72ACC05044F2997 /* AnalyticsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AnalyticsViews.swift; path = Views/Screens/AnalyticsViews.swift; sourceTree = "<group>"; };
+		78BAE3F6010C48A3C876F031 /* ConfigService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigService.swift; sourceTree = "<group>"; };
+		7F461C0E7C383D8399DD4A1E /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DashboardView.swift; path = Views/Screens/DashboardView.swift; sourceTree = "<group>"; };
+		86B08789A64542F3C7F926FA /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = App/RootView.swift; sourceTree = "<group>"; };
+		8D54F76E0A5F96A581DF0CDC /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		8EA6267B86FEA890A3126D89 /* RootViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootViewModel.swift; sourceTree = "<group>"; };
+		8FF5B840204854DC23E1B913 /* PushRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushRouter.swift; sourceTree = "<group>"; };
+		996AD237BC284D463E664FFE /* NestGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NestGuard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E9524B49C6C1B3F4B56A422 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		9E9FABC61000A7FD83B451C6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = Views/Screens/SettingsView.swift; sourceTree = "<group>"; };
+		A7C48534D6D476E8796DBB45 /* WrapperRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrapperRootView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000006 /* NotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000007 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA0000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000009 /* Inter-VariableFont_opsz,wght.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Inter-VariableFont_opsz,wght.ttf"; path = "Fonts/Inter-VariableFont_opsz,wght.ttf"; sourceTree = "<group>"; };
+		AA0000000000000000000028 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		B5E2C51A088860D78AB9FF2E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Theme.swift; path = DesignSystem/Theme.swift; sourceTree = "<group>"; };
+		B81A9A541BA98B4461653460 /* DataRecoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataRecoveryView.swift; path = Views/DataRecoveryView.swift; sourceTree = "<group>"; };
+		B9362427B1F9912B138A4AAC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C0DF31A05CD858EFA27E38B8 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DataStore.swift; path = Persistence/DataStore.swift; sourceTree = "<group>"; };
+		CD5A8EA2AAB0A2B80F1CBD09 /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoPicker.swift; path = Views/Support/PhotoPicker.swift; sourceTree = "<group>"; };
+		CEEE09FAD4946F8809B3A4CF /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Components.swift; path = DesignSystem/Components.swift; sourceTree = "<group>"; };
+		D2C87753B1D5AFD312EBDC91 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D33C269AFFD739FCD10BBA74 /* TaskNoteViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TaskNoteViews.swift; path = Views/Screens/TaskNoteViews.swift; sourceTree = "<group>"; };
+		D493A00E5AB2C28A70E48B42 /* QuickFeedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = QuickFeedViews.swift; path = Views/Screens/QuickFeedViews.swift; sourceTree = "<group>"; };
+		DC0D0ED1C37A085111396317 /* ReviewViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ReviewViews.swift; path = Views/Screens/ReviewViews.swift; sourceTree = "<group>"; };
+		E22D198791CE4BA031453F1D /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = Views/Main/MainTabView.swift; sourceTree = "<group>"; };
+		E2CAA3A9A2F6CBEF59F16073 /* PushManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManager.swift; sourceTree = "<group>"; };
+		E3AEA88A5BB2636415D16E6F /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SampleData.swift; path = Persistence/SampleData.swift; sourceTree = "<group>"; };
+		E713F4F0BC60E612146F92EC /* NoInternetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoInternetView.swift; sourceTree = "<group>"; };
+		E9AFB33FD8B8813ED1C6BD09 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		F38C1383EFBCC658F0D478B0 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Formatters.swift; path = Views/Support/Formatters.swift; sourceTree = "<group>"; };
+		F87DDA497725A3F5B9DB45B7 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LaunchView.swift; path = Views/LaunchView.swift; sourceTree = "<group>"; };
+		FDB0B7E0E559D2DC0B6A66FC /* NestGuard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NestGuard.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4FCBC29864E7C7752B7E193F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000003 /* FirebaseMessaging in Frameworks */,
+				AA0000000000000000000004 /* AppsFlyerLib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000005 /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1992F39B1CC2AC04E846FD8C /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				8D54F76E0A5F96A581DF0CDC /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				996AD237BC284D463E664FFE /* NestGuard.app */,
+				AA0000000000000000000006 /* NotificationService.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B81A9A541BA98B4461653460 /* DataRecoveryView.swift */,
+				F87DDA497725A3F5B9DB45B7 /* LaunchView.swift */,
+				E22D198791CE4BA031453F1D /* MainTabView.swift */,
+				126D6412D96B0B24259B6C7D /* OnboardingView.swift */,
+				71C109F3C72ACC05044F2997 /* AnalyticsViews.swift */,
+				319426D2252C0CB6EE8060E2 /* CareLogViews.swift */,
+				7F461C0E7C383D8399DD4A1E /* DashboardView.swift */,
+				6B0EE22190D2884F84A593AC /* InventoryViews.swift */,
+				D493A00E5AB2C28A70E48B42 /* QuickFeedViews.swift */,
+				DC0D0ED1C37A085111396317 /* ReviewViews.swift */,
+				250523F8D97464E4582F897B /* RouteViews.swift */,
+				9E9FABC61000A7FD83B451C6 /* SettingsView.swift */,
+				3E98AE24FCD68F1B8539779F /* SetupViews.swift */,
+				D33C269AFFD739FCD10BBA74 /* TaskNoteViews.swift */,
+				5904BBC3EB5F385CC9BBF677 /* Charts.swift */,
+				F38C1383EFBCC658F0D478B0 /* Formatters.swift */,
+				27D0249331B4CF850000188E /* NavButton.swift */,
+				CD5A8EA2AAB0A2B80F1CBD09 /* PhotoPicker.swift */,
+				370151156EE8DF60E8B4197B /* Pickers.swift */,
+				47B6A51E629F9163CC7B04B8 /* ShareSheet.swift */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		60007F2925DEA5C892005D77 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				C0DF31A05CD858EFA27E38B8 /* DataStore.swift */,
+				5EBC8BCA7499379A97990386 /* NotificationManager.swift */,
+				E3AEA88A5BB2636415D16E6F /* SampleData.swift */,
+			);
+			name = Persistence;
+			sourceTree = "<group>";
+		};
+		88C0E60A4BC6B52E217836B7 /* Wrapper */ = {
+			isa = PBXGroup;
+			children = (
+				00C9C5890B00D6D3D599CF13 /* AppDelegate.swift */,
+				0584F1FAB789397FA2CFC5D8 /* AppsFlyerManager.swift */,
+				78BAE3F6010C48A3C876F031 /* ConfigService.swift */,
+				E9AFB33FD8B8813ED1C6BD09 /* NetworkMonitor.swift */,
+				E713F4F0BC60E612146F92EC /* NoInternetView.swift */,
+				2A4FE1544741BF04238F0841 /* PrePermissionView.swift */,
+				E2CAA3A9A2F6CBEF59F16073 /* PushManager.swift */,
+				8FF5B840204854DC23E1B913 /* PushRouter.swift */,
+				8EA6267B86FEA890A3126D89 /* RootViewModel.swift */,
+				9E9524B49C6C1B3F4B56A422 /* Secrets.swift */,
+				103918FC3D2E2703AC1266D7 /* WebViewScreen.swift */,
+				A7C48534D6D476E8796DBB45 /* WrapperRootView.swift */,
+				1A61F6ACCBCA39521880496A /* WrapperStore.swift */,
+			);
+			path = Wrapper;
+			sourceTree = "<group>";
+		};
+		88F6051D365956F1766DE80E /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				CEEE09FAD4946F8809B3A4CF /* Components.swift */,
+				B5E2C51A088860D78AB9FF2E /* Theme.swift */,
+			);
+			name = DesignSystem;
+			sourceTree = "<group>";
+		};
+		8D3FC6DB5D0827F168A73277 = {
+			isa = PBXGroup;
+			children = (
+				CE882751F8B3EE4485706ED4 /* NestGuard */,
+				AA0000000000000000000014 /* NotificationService */,
+				1BADDC1D73C1A20F347483E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				57A13D1007FD24BA71912FDD /* Models.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000014 /* NotificationService */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000007 /* NotificationService.swift */,
+				AA0000000000000000000008 /* Info.plist */,
+			);
+			path = NotificationService;
+			sourceTree = "<group>";
+		};
+		CE882751F8B3EE4485706ED4 /* NestGuard */ = {
+			isa = PBXGroup;
+			children = (
+				2171C854B3E784D606254EE5 /* NestGuardApp.swift */,
+				D1D0524B025E57AFFF263442 /* App */,
+				88F6051D365956F1766DE80E /* DesignSystem */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				60007F2925DEA5C892005D77 /* Persistence */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				88C0E60A4BC6B52E217836B7 /* Wrapper */,
+				AA0000000000000000000009 /* Inter-VariableFont_opsz,wght.ttf */,
+				AA0000000000000000000028 /* GoogleService-Info.plist */,
+				B9362427B1F9912B138A4AAC /* Assets.xcassets */,
+				D2C87753B1D5AFD312EBDC91 /* Info.plist */,
+				FDB0B7E0E559D2DC0B6A66FC /* NestGuard.entitlements */,
+				1992F39B1CC2AC04E846FD8C /* Preview Content */,
+			);
+			path = NestGuard;
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2DED7C07DE9E23D400C8814B /* AppSettings.swift */,
+				86B08789A64542F3C7F926FA /* RootView.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* NestGuard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5EB39897192143D4967C0D30 /* Build configuration list for PBXNativeTarget "NestGuard" */;
+			buildPhases = (
+				C197A1D4E0DE673615AC32CB /* Sources */,
+				4FCBC29864E7C7752B7E193F /* Frameworks */,
+				8A6A452CEE30B0908A47D41D /* Resources */,
+				AA0000000000000000000012 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000015 /* PBXTargetDependency */,
+			);
+			name = NestGuard;
+			packageProductDependencies = (
+				AA0000000000000000000021 /* FirebaseMessaging */,
+				AA0000000000000000000022 /* AppsFlyerLib */,
+			);
+			productName = NestGuard;
+			productReference = 996AD237BC284D463E664FFE /* NestGuard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA0000000000000000000010 /* NotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000016 /* Build configuration list for PBXNativeTarget "NotificationService" */;
+			buildPhases = (
+				AA0000000000000000000017 /* Sources */,
+				AA0000000000000000000013 /* Frameworks */,
+				AA0000000000000000000018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NotificationService;
+			packageProductDependencies = (
+				AA0000000000000000000023 /* FirebaseMessaging */,
+			);
+			productName = NotificationService;
+			productReference = AA0000000000000000000006 /* NotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		918C003BCFAD5126596AF1AD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 13.4.1;
+						SystemCapabilities = {
+							com.apple.Push = {
+								enabled = 1;
+							};
+						};
+					};
+					AA0000000000000000000010 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 554413E5B571899B8DE64F47 /* Build configuration list for PBXProject "NestGuard" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D3FC6DB5D0827F168A73277;
+			packageReferences = (
+				AA0000000000000000000019 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+				AA0000000000000000000020 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 1BADDC1D73C1A20F347483E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* NestGuard */,
+				AA0000000000000000000010 /* NotificationService */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8A6A452CEE30B0908A47D41D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6A3DD53705BB24D881BFEDF /* Preview Assets.xcassets in Resources */,
+				D104D11189389958E0E9F8CD /* Assets.xcassets in Resources */,
+				AA0000000000000000000001 /* Inter-VariableFont_opsz,wght.ttf in Resources */,
+				AA0000000000000000000027 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000024 /* NotificationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C197A1D4E0DE673615AC32CB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F30DED1EBA42C0BC05F91D8C /* AppSettings.swift in Sources */,
+				E778BEAA207CC8A8B11361D2 /* RootView.swift in Sources */,
+				6C5C1D2C2CF4EACD4447B715 /* Components.swift in Sources */,
+				557F59D77786754CBC65F9F0 /* Theme.swift in Sources */,
+				3B27A56E6BE17FE1732830BE /* Models.swift in Sources */,
+				C88AE5E4A8137E459BD4A24C /* NestGuardApp.swift in Sources */,
+				332D7169A3FC4C4ADB830067 /* DataStore.swift in Sources */,
+				7811D8C64EE88C8B39822B69 /* NotificationManager.swift in Sources */,
+				23BDFDA3C2F63446E413087D /* SampleData.swift in Sources */,
+				3293128A40F8CD7855B7E3AC /* DataRecoveryView.swift in Sources */,
+				63FE49C6AAD69651EB453AB7 /* LaunchView.swift in Sources */,
+				888562102ACCC6B9D26BAB2D /* MainTabView.swift in Sources */,
+				89D77232810C27B195064975 /* OnboardingView.swift in Sources */,
+				C22544B2ADB86F7E89165995 /* AnalyticsViews.swift in Sources */,
+				ADC8D6A669BAF264BD944A7D /* CareLogViews.swift in Sources */,
+				49144716261B2873B8472FDF /* DashboardView.swift in Sources */,
+				EB7D5C33B5DE5F57B03B612B /* InventoryViews.swift in Sources */,
+				9C77F703E53D83CCFFAC4F33 /* QuickFeedViews.swift in Sources */,
+				BC774734DC11710FB36FB18A /* ReviewViews.swift in Sources */,
+				55D415DA30913C5A374FBE13 /* RouteViews.swift in Sources */,
+				B402B5445DE57EFC00CCDDD1 /* SettingsView.swift in Sources */,
+				1197B07837EAC7B5BC08E74A /* SetupViews.swift in Sources */,
+				0011B3FA6D021F81941281CA /* TaskNoteViews.swift in Sources */,
+				8FE78138266E2BD8438CCA2D /* Charts.swift in Sources */,
+				2C97A6AD787A9D7235D5AF25 /* Formatters.swift in Sources */,
+				30DB9912EE1A785C69F8C9F8 /* NavButton.swift in Sources */,
+				DCFD0AC695258DBA5B125E23 /* PhotoPicker.swift in Sources */,
+				460C008788015D5847F2A289 /* Pickers.swift in Sources */,
+				FF98A4123A1747CCAE740F0C /* ShareSheet.swift in Sources */,
+				A605E79968C8729D6CDB64A1 /* AppDelegate.swift in Sources */,
+				302924D07F067FF2343CF9A9 /* AppsFlyerManager.swift in Sources */,
+				9F27396F1A1CC0CAD7989FDD /* ConfigService.swift in Sources */,
+				FA5729EF2AC3653422203396 /* NetworkMonitor.swift in Sources */,
+				DEA641E168765EBB05AF638E /* NoInternetView.swift in Sources */,
+				CB3080B59D6585229D177AD5 /* PrePermissionView.swift in Sources */,
+				91A1673D7D98421D3D0179FA /* PushManager.swift in Sources */,
+				BE09509C726E0E9046AFB490 /* PushRouter.swift in Sources */,
+				1E4C2E49370D491E2264DB2B /* RootViewModel.swift in Sources */,
+				8EEBEBBC9CDD3D15EF37F51C /* Secrets.swift in Sources */,
+				037E822D2E4C76996773E0B9 /* WebViewScreen.swift in Sources */,
+				C1CD51C94E0D991CF6B972A5 /* WrapperRootView.swift in Sources */,
+				908902913A5FEB30849C52F8 /* WrapperStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA0000000000000000000015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0000000000000000000010 /* NotificationService */;
+			targetProxy = AA0000000000000000000011 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1AD3193D2AA82BB342AF9019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NestGuard/NestGuard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NestGuard/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NestGuard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Nest Guard";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.NestGuard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		278C5A3EB8F05FE39E171C50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NestGuard/NestGuard.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NestGuard/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NestGuard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Nest Guard";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.NestGuard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4FF944F08AACB37CF71EA40B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.NestGuard.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.guardian.NestGuard.NotificationService;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F3E469D9CF2672B87FCF79D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		554413E5B571899B8DE64F47 /* Build configuration list for PBXProject "NestGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F3E469D9CF2672B87FCF79D5 /* Debug */,
+				4FF944F08AACB37CF71EA40B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5EB39897192143D4967C0D30 /* Build configuration list for PBXNativeTarget "NestGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				278C5A3EB8F05FE39E171C50 /* Debug */,
+				1AD3193D2AA82BB342AF9019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000016 /* Build configuration list for PBXNativeTarget "NotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000025 /* Debug */,
+				AA0000000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA0000000000000000000019 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.14.0;
+			};
+		};
+		AA0000000000000000000020 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA0000000000000000000021 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000020 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		AA0000000000000000000022 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000019 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+		AA0000000000000000000023 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000020 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 918C003BCFAD5126596AF1AD /* Project object */;
+}
