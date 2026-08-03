@@ -493,8 +493,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NestGuard/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Nest Guard";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera when a website requests an upload.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library when a website requests an upload.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this permission to measure app performance and deliver a relevant experience.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -527,8 +531,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = NestGuard/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Nest Guard";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow access to the camera when a website requests an upload.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Allow access to the photo library when a website requests an upload.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this permission to measure app performance and deliver a relevant experience.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
