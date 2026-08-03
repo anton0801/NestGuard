@@ -236,15 +236,29 @@ struct ReviewConfetti: View {
         GeometryReader { geo in
             ZStack {
                 ForEach(0..<pieces, id: \.self) { i in
+//                    let colors: [Color] = [Palette.meadow, Palette.straw, Palette.berry, Palette.sky, Palette.clay]
+//                    RoundedRectangle(cornerRadius: 2)
+//                        .fill(colors[i % colors.count])
+//                        .frame(width: 8, height: 12)
+//                        .rotationEffect(.degrees(Double(i) * 33))
+//                        .position(x: geo.size.width * (0.1 + 0.8 * (Double(i % 7) / 6)),
+//                                  y: go ? geo.size.height + 40 : -40)
+//                        .opacity(go ? 0 : 1)
+//                        .animation(.easeIn(duration: 1.4).delay(Double(i) * 0.02), value: go)
                     let colors: [Color] = [Palette.meadow, Palette.straw, Palette.berry, Palette.sky, Palette.clay]
+                    let rotation: Angle = .degrees(Double(i) * 33)
+                    let xFraction: CGFloat = 0.1 + 0.8 * (CGFloat(i % 7) / 6)
+                    let posX: CGFloat = geo.size.width * xFraction
+                    let posY: CGFloat = go ? geo.size.height + 40 : -40
+                    let delay: Double = Double(i) * 0.02
+
                     RoundedRectangle(cornerRadius: 2)
                         .fill(colors[i % colors.count])
                         .frame(width: 8, height: 12)
-                        .rotationEffect(.degrees(Double(i) * 33))
-                        .position(x: geo.size.width * (0.1 + 0.8 * (Double(i % 7) / 6)),
-                                  y: go ? geo.size.height + 40 : -40)
+                        .rotationEffect(rotation)
+                        .position(x: posX, y: posY)
                         .opacity(go ? 0 : 1)
-                        .animation(.easeIn(duration: 1.4).delay(Double(i) * 0.02), value: go)
+                        .animation(.easeIn(duration: 1.4).delay(delay), value: go)
                 }
             }
         }
